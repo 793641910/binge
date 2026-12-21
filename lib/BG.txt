@@ -15,7 +15,8 @@ CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
 刘德华演唱会上,http://rihou.cc:555/tv/[mv]今日演上
 刘德华演唱会中,http://rihou.cc:555/tv/[mv]今日演中
 刘德华演唱会下,http://rihou.cc:555/tv/[mv]今日演下
-
+邵氏喜剧,http://38.75.136.137:98/gslb/dsdqpub/lbssxj.m3u8?auth=testpub
+邵氏武侠,http://38.75.136.137:98/gslb/dsdqpub/lbsswx.m3u8?auth=testpub
 邵氏影院,http://lxajh.top/tv/douyu.php?id=4246519
 邵氏影院,http://www.douzhicloud.site:35455/douyu/4246519
 
@@ -37,6 +38,7 @@ CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
 
 
 湖南4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 深圳卫视4K,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
